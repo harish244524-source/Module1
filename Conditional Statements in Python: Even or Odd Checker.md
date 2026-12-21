@@ -21,7 +21,6 @@ else:
 
 ## Output
 Enter a number: 7
-ODDEnter a number: 7
 ODD
 
 ## Result
